@@ -1,0 +1,11 @@
+streamlit
+langgraph
+langchain
+langchain-community
+langchain-groq
+langchain-tavily
+faiss-cpu
+langchain-huggingface
+python-dotenv
+markdown2
+weasyprint
